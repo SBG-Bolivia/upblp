@@ -2,8 +2,9 @@
 
 import { useEffect, useRef, useState } from "react";
 import { gsap } from "@/lib/gsap";
+import { privateUrls } from "@/lib/aws/env";
 
-const WHATSAPP_URL = "https://chat.whatsapp.com/E3JGbxrbDYaICTwRpIN1Jz";
+const WHATSAPP_URL = privateUrls.whatsappContact;
 
 const CARRERAS = [
   "Ing. de Sistemas",

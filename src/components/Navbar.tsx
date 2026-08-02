@@ -66,8 +66,10 @@ export default function Navbar() {
         {/* Brand */}
         <a href="#" className="flex items-center gap-2.5 shrink-0">
           <Image
-            src="/aws-upb-logo.svg"
-            alt="AWS UPB Builders"
+            src={scrolled
+              ? "/new-images/LOGOS/SVG/POSITIVO/LOGO AWS POSITIVO 4.svg"
+              : "/new-images/LOGOS/SVG/NEGATIVO/LOGO AWS NEGATIVO 6.svg"}
+            alt="AWS Student Builder Group UPB La Paz"
             width={28}
             height={28}
             className="rounded"
@@ -76,7 +78,7 @@ export default function Navbar() {
             className={`font-semibold text-sm leading-none transition-colors duration-300 ${brand}`}
             style={{ letterSpacing: "-0.01em" }}
           >
-            AWS UPB Builders
+            AWS UPB La Paz
             <span className={`font-normal transition-colors duration-300 ${sub}`}> / SBG</span>
           </span>
         </a>

@@ -15,7 +15,7 @@ const IMAGES = [
 const TITLE = "Colaboración con otras comunidades.";
 
 const DESCRIPTION =
-  "AWS Student Builder Group Cochabamba mantiene una relación activa con distintas comunidades tecnológicas, promoviendo la colaboración, el aprendizaje compartido y la creación de espacios para el crecimiento profesional de estudiantes y desarrolladores. La participación conjunta en eventos, talleres y actividades comunitarias fortalece el ecosistema tecnológico local y permite generar oportunidades de aprendizaje de mayor impacto.";
+  "AWS Student Builder Group UPB La Paz mantiene una relación activa con la red de Student Builder Groups de Bolivia y otras comunidades tecnológicas. Promovemos el aprendizaje compartido, la colaboración entre ciudades y espacios de crecimiento profesional para estudiantes y desarrolladores.";
 
 function splitFirstParagraph(text: string): [string, string] {
   const idx = text.indexOf(". ");

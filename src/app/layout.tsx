@@ -18,14 +18,14 @@ const jetbrainsMono = JetBrains_Mono({
 const BASE_URL = "https://upbbuilders.vercel.app";
 
 export const metadata: Metadata = {
-  title: "AWS Student Builder Group — UPB Cochabamba",
+  title: "AWS Student Builder Group — UPB La Paz",
   description:
-    "La comunidad de builders estudiantiles en la Universidad Privada Boliviana, Cochabamba. Construimos, aprendemos y enviamos juntos.",
+    "La comunidad de builders estudiantiles de la Universidad Privada Boliviana, La Paz. Construimos, aprendemos y aportamos a la red AWS Student Builder Group Bolivia.",
   metadataBase: new URL(BASE_URL),
   openGraph: {
-    title: "AWS Student Builder Group — UPB Cochabamba",
+    title: "AWS Student Builder Group — UPB La Paz",
     description:
-      "Construyendo el futuro tech de Cochabamba. Membresía gratis para estudiantes UPB.",
+      "Construyendo el futuro tech de La Paz, conectados con AWS Student Builder Group Bolivia.",
     url: BASE_URL,
     siteName: "AWS UPB Builders",
     locale: "es_BO",
@@ -35,14 +35,14 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "AWS Student Builder Group — UPB Cochabamba",
+        alt: "AWS Student Builder Group — UPB La Paz",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AWS Student Builder Group — UPB Cochabamba",
-    description: "Construyendo el futuro tech de Cochabamba.",
+    title: "AWS Student Builder Group — UPB La Paz",
+    description: "Construyendo el futuro tech de La Paz.",
     images: ["/og-image.png"],
   },
 };

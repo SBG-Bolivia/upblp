@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const runtime = "edge";
-export const alt = "AWS Student Builder Group — UPB Cochabamba";
+export const alt = "AWS Student Builder Group — UPB La Paz";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -63,7 +63,7 @@ export default function OGImage() {
             }}
           >
             Construye el próximo{" "}
-            <span style={{ color: "#5cf2c8" }}>Cochabamba,</span>
+            <span style={{ color: "#5cf2c8" }}>La Paz,</span>
             {" "}en código.
           </div>
           <div
@@ -73,7 +73,7 @@ export default function OGImage() {
               lineHeight: 1.5,
             }}
           >
-            AWS Student Builder Group · Universidad Privada Boliviana · Cochabamba
+            AWS Student Builder Group · Universidad Privada Boliviana · La Paz
           </div>
         </div>
 

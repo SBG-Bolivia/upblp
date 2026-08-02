@@ -5,8 +5,8 @@ import Image from "next/image";
 import { gsap } from "@/lib/gsap";
 
 const PARTNERS = [
-  { name: "Amazon Web Services", logo: "/aws-upb-logo.svg", width: 48 },
-  { name: "UPB Cochabamba", label: "UPB", isText: true },
+  { name: "AWS Student Builder Group UPB La Paz", logo: "/new-images/LOGOS/SVG/POSITIVO/LOGO AWS POSITIVO 4.svg", width: 48 },
+  { name: "UPB La Paz", label: "UPB La Paz", isText: true },
   { name: "GitHub Education", label: "GitHub", isText: true },
   { name: "Vercel", label: "Vercel", isText: true },
   { name: "Supabase", label: "Supabase", isText: true },
@@ -39,9 +39,9 @@ export default function Partners() {
             Respaldado por AWS
           </span>
           <p className="text-[18px] md:text-[20px] text-ink-700 dark:text-ink-200 leading-relaxed" style={{ letterSpacing: "-0.01em" }}>
-            Somos un grupo oficial del programa AWS Student Builders — conectados
-            a una comunidad global de builders, con el respaldo y los recursos de
-            Amazon Web Services.
+            Somos AWS Student Builder Group UPB La Paz: una comunidad local
+            conectada con builders de toda Bolivia y con el respaldo y los
+            recursos de Amazon Web Services.
           </p>
         </div>
 

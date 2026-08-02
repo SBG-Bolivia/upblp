@@ -4,7 +4,7 @@ import { useEffect, useRef } from "react";
 import Image from "next/image";
 import { gsap, ScrollTrigger } from "@/lib/gsap";
 
-const HEADLINE_WORDS = ["Construyendo", "el", "futuro", "tech", "de", "Cochabamba"];
+const HEADLINE_WORDS = ["Construyendo", "el", "futuro", "tech", "de", "La", "Paz"];
 
 export default function Hero() {
   const sectionRef = useRef<HTMLElement>(null);
@@ -136,7 +136,7 @@ export default function Hero() {
                 ref={(el) => { wordsRef.current[i] = el; }}
                 className="inline-block mr-[0.22em] last:mr-0"
               >
-                {word === "Cochabamba" ? (
+                {word === "Paz" ? (
                   <em
                     className="not-italic"
                     style={{
@@ -161,8 +161,8 @@ export default function Hero() {
             className="text-[17px] leading-relaxed text-white/70 max-w-[520px] mb-8"
           >
             AWS Student Builder Group en la Universidad Privada Boliviana,
-            Cochabamba. Aquí se construyen proyectos reales, se aprende en
-            comunidad y se shipea — con AWS y más allá.
+            La Paz. Construimos proyectos reales, aprendemos en comunidad y
+            aportamos a una red de builders que crece en toda Bolivia.
           </p>
 
           <div ref={ctasRef} className="flex flex-wrap gap-3">
@@ -188,7 +188,7 @@ export default function Hero() {
         <div className="flex flex-col gap-8 lg:gap-10">
           {/* Logo */}
           <div ref={logoRef} className="flex justify-center lg:justify-end">
-            <div className="relative w-48 h-48 lg:w-56 lg:h-56">
+            <div className="relative w-full max-w-[420px] h-40 lg:h-44">
               <div
                 className="absolute inset-0 rounded-3xl"
                 style={{
@@ -198,8 +198,8 @@ export default function Hero() {
                 }}
               />
               <Image
-                src="/aws-upb-logo.svg"
-                alt="AWS Student Builder Group UPB"
+                src="/new-images/LOGOS/SVG/NEGATIVO/LOGO AWS NEGATIVO 8.svg"
+                alt="AWS Student Builder Group UPB La Paz"
                 fill
                 className="object-contain drop-shadow-2xl"
                 priority
@@ -215,12 +215,12 @@ export default function Hero() {
             {[
               {
                 label: "Institution",
-                value: "Universidad Privada Boliviana · Cochabamba",
+                value: "Universidad Privada Boliviana · La Paz",
               },
               {
                 label: "Maintainer",
-                value: "Student Builder Group",
-                sub: "v1.0.0",
+                value: "AWS Student Builder Group Bolivia",
+                sub: "LPZ",
               },
             ].map(({ label, value, sub }) => (
               <div key={label}>
