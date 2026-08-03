@@ -14,10 +14,10 @@ type RealEvent = {
 
 const EVENTS: RealEvent[] = [
   {
-    title: "MeetUp de Lanzamiento AWS Student Builder Group Cochabamba",
+    title: "MeetUp de lanzamiento · comunidad Bolivia",
     date: "FEB 2026",
     tag: "/ Lanzamiento",
-    desc: "Este evento marcó el lanzamiento oficial de AWS Student Builder Group Cochabamba. La actividad se realizó en los laboratorios de la Universidad Privada Boliviana (UPB) y reunió a estudiantes interesados en computación en la nube, desarrollo de software y tecnologías AWS. Durante la jornada se realizó una introducción al ecosistema AWS, presentando los conceptos fundamentales de computación en la nube y mostrando el potencial de las herramientas disponibles para estudiantes. Además, se desarrolló un taller práctico utilizando servicios fundamentales de AWS, incluyendo Amazon S3 y AWS Lambda, permitiendo a los participantes tener un primer contacto con la creación de soluciones serverless.",
+    desc: "Un registro del lanzamiento de la comunidad AWS Student Builder Group en Bolivia. Estas experiencias muestran el tipo de encuentros, aprendizaje práctico y colaboración que conecta a builders de La Paz y otras ciudades. Durante la jornada se presentó el ecosistema AWS y se realizó un taller con Amazon S3 y AWS Lambda.",
     images: [
       "/events/meetup-launch/20260224_195945805.jpg",
       "/events/meetup-launch/20260304_212823213.jpg",
@@ -45,10 +45,10 @@ const EVENTS: RealEvent[] = [
     ],
   },
   {
-    title: "Lanzamiento Student Community Day Cochabamba",
+    title: "Student Community Day · comunidad Bolivia",
     date: "JUN 2026",
     tag: "/ Comunidad",
-    desc: "Durante este evento se realizó la presentación oficial del Student Community Day en Cochabamba. Los asistentes conocieron los objetivos de la iniciativa, las oportunidades de participación y el impacto que este tipo de actividades genera dentro del ecosistema tecnológico estudiantil. Como parte de la agenda se desarrolló un taller práctico de despliegue de aplicaciones utilizando AWS Amplify, mostrando cómo publicar aplicaciones modernas de forma rápida y escalable.",
+    desc: "La comunidad AWS Student Builder Group Bolivia se reúne para compartir oportunidades, aprendizaje y proyectos. AWS SBG UPB La Paz se suma a esta red que impulsa encuentros estudiantiles y experiencias prácticas como el despliegue de aplicaciones con AWS Amplify.",
     images: [
       "/events/lanzamiento-scd/20260608_195945.jpg",
       "/events/lanzamiento-scd/20260610_010743198.jpg",
@@ -239,8 +239,8 @@ export default function Events() {
             </h2>
             <p className="text-[16px] text-white/50 leading-relaxed max-w-xl">
               Actividades reales organizadas por AWS Student Builder Group
-              Cochabamba. Talleres, meetups y lanzamientos que ya son parte de
-              la comunidad.
+              Bolivia. Talleres, meetups y lanzamientos que reflejan una red de
+              builders a la que AWS SBG UPB La Paz aporta y acompaña.
             </p>
           </div>
         </div>

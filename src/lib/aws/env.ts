@@ -30,6 +30,10 @@ export const awsConfig = {
     process.env.NEXT_PUBLIC_BASE_URL || "http://localhost:3000",
 } as const;
 
+export const privateUrls = {
+  whatsappContact: process.env.SBG_WHATSAPP_CONTACT || "http://localhost:3000/whatsapp-contact",
+}
+
 /**
  * Throws a clear error if the env vars required to *issue* certificates are
  * missing. Read paths (verification page) don't need bucket/sender, so this is

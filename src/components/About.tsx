@@ -155,12 +155,13 @@ export default function About() {
               Hacemos cosas reales. Juntos.
             </h2>
             <p className="text-[16px] text-ink-500 dark:text-ink-400 leading-relaxed max-w-xl">
-              Somos el AWS Student Builder Group oficial de la UPB Cochabamba —
-              parte de una comunidad global de builders respaldada por AWS.
+              Somos el AWS Student Builder Group de la UPB La Paz — parte de
+              una comunidad global de builders respaldada por AWS y conectada
+              con los Student Builder Groups de Bolivia.
               Diseñadores, devs, analistas o estudiantes de filosofía: si querés
               construir algo, tenés un lugar acá. Aprendemos con tecnología de
               nube de clase mundial y pensamos en grande — proyectos que nacen en
-              Cochabamba y escalan al mundo. La membresía es gratis. El trabajo, no.
+              La Paz y escalan al mundo. La membresía es gratis. El trabajo, no.
             </p>
           </div>
         </div>
@@ -217,4 +218,3 @@ export default function About() {
     </section>
   );
 }
-

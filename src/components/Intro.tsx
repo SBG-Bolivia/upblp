@@ -93,8 +93,8 @@ export default function Intro() {
       <div className="flex flex-col items-center gap-7">
         <div ref={logoRef}>
           <Image
-            src="/aws-upb-logo.svg"
-            alt="AWS UPB Builders"
+            src="/new-images/LOGOS/SVG/NEGATIVO/LOGO AWS NEGATIVO 6.svg"
+            alt="AWS Student Builder Group UPB La Paz"
             width={80}
             height={80}
           />
@@ -105,7 +105,7 @@ export default function Intro() {
             ref={metaRef}
             className="font-mono text-[10px] uppercase tracking-[0.22em] text-white/35"
           >
-            Student Builder Group · UPB Cbba
+            Student Builder Group · UPB LPZ
           </p>
 
           <div className="w-40 h-px bg-white/10 overflow-hidden">

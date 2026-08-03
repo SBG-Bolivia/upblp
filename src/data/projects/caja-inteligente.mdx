@@ -1,0 +1,34 @@
+---
+title: 'Caja Inteligente'
+summary: 'MVP para estructurar evidencia financiera de comerciantes informales en Bolivia.'
+---
+
+## Contexto
+
+Caja Inteligente es un MVP que ayuda a un asesor de crédito a convertir evidencia financiera dispersa en información revisable. El flujo contempla solicitudes de crédito, imágenes de cuadernos de venta, comprobantes QR y recibos.
+
+## Problema
+
+La evaluación de un comerciante informal suele requerir revisar evidencia heterogénea y registrar datos manualmente. Esto vuelve lenta la preparación de un caso y dificulta tener un resumen consistente antes del análisis crediticio.
+
+## Solución
+
+La aplicación web permite crear una solicitud, subir evidencias y revisar las transacciones extraídas. El asesor puede corregir, rechazar o agregar transacciones, dejar notas y avanzar el estado del caso hasta que esté listo para análisis.
+
+## Arquitectura
+
+- **Frontend web:** React 19, TypeScript, Vite, TanStack Router y TanStack Query.
+- **API:** FastAPI expone los endpoints de solicitudes, evidencias, transacciones y notas.
+- **Datos:** MySQL conserva solicitudes, estados y las transacciones revisadas.
+- **Extracción:** Gemini Flash procesa evidencia cuando hay una clave configurada; de lo contrario, un proveedor simulado permite probar el flujo completo sin llamadas externas.
+
+## Flujo de trabajo
+
+1. El precliente completa la solicitud y adjunta comprobantes.
+2. El backend registra la gestión y procesa o simula la extracción de transacciones.
+3. El asesor revisa el resumen, la evidencia y cada transacción.
+4. El caso avanza de pendiente a listo para análisis con las notas correspondientes.
+
+## Estado actual
+
+El material local documenta el contrato de la API, los roles sin inicio de sesión y la puesta en marcha de los dos servicios. La demostración en video permanece en el directorio local como material de referencia y no se modifica ni se publica automáticamente.

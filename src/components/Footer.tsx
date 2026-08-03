@@ -13,14 +13,14 @@ export default function Footer() {
         {/* Brand */}
         <div className="flex items-center gap-3">
           <Image
-            src="/aws-upb-logo.svg"
-            alt="AWS UPB"
+            src="/new-images/LOGOS/SVG/POSITIVO/LOGO AWS POSITIVO 4.svg"
+            alt="AWS Student Builder Group UPB La Paz"
             width={22}
             height={22}
             className="rounded opacity-60"
           />
           <span className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-500 dark:text-ink-500">
-            © 2026 · AWS UPB Builders · Cochabamba
+            © 2026 · AWS UPB Builders · La Paz
           </span>
         </div>
 

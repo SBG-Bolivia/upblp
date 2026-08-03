@@ -29,7 +29,7 @@ export async function sendCertificateEmail(input: CertEmailInput): Promise<void>
                   <p>¡Gracias por venir a <b>${input.eventName}</b>, ${firstName}!</p>
                   <p>Aquí está tu certificado verificable:</p>
                   <p><a href="${url}" style="color:#06175d;font-weight:bold">${url}</a></p>
-                  <p style="color:#5d6383;font-size:13px">AWS Student Builder Group · UPB Cochabamba</p>
+                  <p style="color:#5d6383;font-size:13px">AWS Student Builder Group · UPB La Paz</p>
                 </div>`,
             },
             Text: {

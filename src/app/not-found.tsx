@@ -67,7 +67,7 @@ export default function NotFound() {
         </div>
 
         <span className="font-mono text-[10px] text-white/20 uppercase tracking-[0.14em]">
-          AWS UPB Builders · Cochabamba · 1840 m.s.n.m.
+          AWS UPB Builders · La Paz · Bolivia
         </span>
       </div>
     </div>

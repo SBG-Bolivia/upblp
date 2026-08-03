@@ -1,11 +1,11 @@
 const ITEMS = [
   "AWS Student Builder Group",
-  "UPB Cochabamba",
+  "UPB La Paz",
   "Demo Night #07",
   "React · Next.js · Tailwind",
   "Build in public",
   "Shipea algo este semestre",
-  "1840 m.s.n.m.",
+  "AWS Student Builder Group Bolivia",
   "AWS Lambda · S3 · DynamoDB",
   "Gratis para estudiantes UPB",
   "Open to every carrera",

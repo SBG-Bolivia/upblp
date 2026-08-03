@@ -119,7 +119,7 @@ export async function generateCertificatePdf(
     );
   } else {
     drawCentered("CERTIFICADO DE PARTICIPACIÓN", width / 2, height - 130, 22, NAVY);
-    page.drawText("AWS Student Builder Group · UPB Cochabamba", {
+    page.drawText("AWS Student Builder Group · UPB La Paz", {
       x: 60,
       y: height - 160,
       size: 11,
